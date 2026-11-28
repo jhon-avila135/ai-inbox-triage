@@ -1,0 +1,21 @@
+{
+  "name": "TiendaVerde",
+  "description": "Tienda en línea de productos ecológicos para el hogar (negocio ficticio para la demo).",
+  "country": "Ecuador",
+  "support_signature": "Equipo de atención de TiendaVerde",
+  "policies": {
+    "envios": "Enviamos a todo Ecuador. Quito y Guayaquil: 1 a 2 días hábiles. Resto del país: 3 a 5 días hábiles. Envío gratis desde 40 USD.",
+    "devoluciones": "Aceptamos devoluciones hasta 15 días después de la entrega si el producto está sin usar y en su empaque. El reembolso se hace al mismo medio de pago en 5 a 7 días hábiles.",
+    "productos_danados": "Si un producto llega dañado, el cliente envía una foto y lo reemplazamos sin costo.",
+    "ventas_mayoristas": "Pedidos mayoristas desde 50 unidades por producto, con 15% de descuento. Los atiende el área comercial.",
+    "horario_atencion": "Lunes a viernes de 9:00 a 18:00. Sábados de 9:00 a 13:00."
+  },
+  "categories": {
+    "order_status": "Estado de un pedido o envío",
+    "return_refund": "Devolución, cambio o reembolso",
+    "product_question": "Pregunta sobre un producto o disponibilidad",
+    "sales_lead": "Posible venta: cotización, pedido grande o mayorista",
+    "complaint": "Queja o mala experiencia",
+    "other": "Otro tema o spam"
+  }
+}

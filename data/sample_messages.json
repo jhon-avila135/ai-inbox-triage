@@ -1,0 +1,12 @@
+[
+  {"channel": "email", "sender_name": "María López", "subject": "¿Dónde está mi pedido?", "body": "Hola, hice el pedido #TV-10482 hace 6 días a Cuenca y todavía no llega. ¿Me pueden decir cuándo lo recibo? Gracias."},
+  {"channel": "web_form", "sender_name": "Carlos Andrade", "subject": "Cotización para hotel", "body": "Buenas tardes, administro un hotel en Baños y necesito 200 dispensadores de jabón ecológico y 150 cepillos de bambú cada mes. ¿Qué precio me pueden dar?"},
+  {"channel": "whatsapp", "sender_name": "Lucía Vera", "subject": "", "body": "El frasco de vidrio llegó roto 😞 pedido TV-10511. Es la segunda vez que me pasa, estoy muy molesta."},
+  {"channel": "email", "sender_name": "Jorge Paredes", "subject": "Devolución", "body": "Quiero devolver las bolsas reutilizables del pedido TV-10399, no son del tamaño que esperaba. Están sin usar. ¿Cómo hago?"},
+  {"channel": "web_form", "sender_name": "Ana Torres", "subject": "Detergente", "body": "¿El detergente líquido de lavanda sirve para ropa de bebé? ¿Tienen en presentación de 5 litros?"},
+  {"channel": "email", "sender_name": "Promo SEO", "subject": "Posicione su web en Google #1 garantizado", "body": "Ofrecemos servicios de SEO garantizados, primer lugar en Google en 7 días. Responda para más información."},
+  {"channel": "whatsapp", "sender_name": "Pedro Salazar", "subject": "", "body": "Hola!! Me encantaron los cepillos de bambú, ya es mi tercera compra. ¿Van a sacar pasta dental en tabletas?"},
+  {"channel": "email", "sender_name": "Valeria Ruiz", "subject": "Cobro duplicado URGENTE", "body": "Me cobraron dos veces el pedido TV-10530 en la tarjeta. Necesito que me devuelvan el dinero hoy mismo o pondré una queja en la Defensoría del Pueblo."},
+  {"channel": "email", "sender_name": "John Miller", "subject": "Shipping to the US?", "body": "Hi, do you ship to the United States? I'd like to order the bamboo kitchen set."},
+  {"channel": "web_form", "sender_name": "Restaurante El Fogón", "subject": "Pedido grande", "body": "Necesitamos 80 paquetes de servilletas compostables al mes para nuestros 3 locales. ¿Tienen factura y crédito a 30 días?"}
+]
