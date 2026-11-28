@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bandeja inteligente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand__logo" aria-hidden="true">✉</div>
+      <div>
+        <h1><span id="business-name">Bandeja inteligente</span></h1>
+        <p class="brand__sub">Bandeja de entrada con IA · <span id="mode-label">…</span></p>
+      </div>
+    </div>
+    <div class="topbar__actions">
+      <button class="button button--ghost" id="load-samples" type="button">Cargar mensajes de ejemplo</button>
+      <a class="button button--ghost" href="/api/export.csv">Exportar CSV</a>
+      <button class="button" id="open-compose" type="button">+ Probar un mensaje</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="stats" aria-label="Resumen">
+      <div class="stat"><span class="stat__label">Por revisar</span><strong id="stat-pending">0</strong></div>
+      <div class="stat stat--urgent"><span class="stat__label">Urgentes</span><strong id="stat-urgent">0</strong></div>
+      <div class="stat stat--lead"><span class="stat__label">Posibles ventas</span><strong id="stat-leads">0</strong></div>
+      <div class="stat"><span class="stat__label">Mensajes totales</span><strong id="stat-total">0</strong></div>
+    </section>
+
+    <nav class="filters" id="filters" aria-label="Filtrar por categoría"></nav>
+
+    <div class="workspace">
+      <section class="inbox" aria-label="Mensajes">
+        <ul id="message-list" class="message-list"></ul>
+        <p id="empty-inbox" class="empty">No hay mensajes. Pulsa “Cargar mensajes de ejemplo” para probar.</p>
+      </section>
+
+      <section class="detail" id="detail" aria-label="Detalle del mensaje" hidden>
+        <div class="detail__head">
+          <div>
+            <h2 id="detail-sender"></h2>
+            <p class="muted" id="detail-meta"></p>
+          </div>
+          <span class="pill" id="detail-status"></span>
+        </div>
+        <p class="detail__subject" id="detail-subject"></p>
+        <blockquote class="detail__body" id="detail-body"></blockquote>
+
+        <div class="facts" id="detail-facts"></div>
+        <p class="summary"><strong>Resumen IA:</strong> <span id="detail-summary"></span></p>
+
+        <label class="reply-label" for="detail-reply">Respuesta sugerida (puedes editarla)</label>
+        <textarea id="detail-reply" rows="8"></textarea>
+        <div class="detail__actions">
+          <button class="button" id="approve" type="button">Aprobar respuesta</button>
+          <button class="button button--ghost" id="copy" type="button">Copiar</button>
+          <button class="button button--ghost" id="archive" type="button">Archivar</button>
+        </div>
+        <p class="muted small" id="detail-feedback" role="status"></p>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="compose">
+    <form method="dialog" id="compose-form">
+      <h2>Probar con un mensaje</h2>
+      <p class="muted small">Escribe como si fueras un cliente de la tienda. La IA lo clasificará y redactará una respuesta.</p>
+      <label>Nombre<input name="sender_name" required maxlength="120" value="Cliente de prueba"></label>
+      <label>Canal
+        <select name="channel">
+          <option value="email">Correo</option>
+          <option value="whatsapp">WhatsApp</option>
+          <option value="web_form">Formulario web</option>
+        </select>
+      </label>
+      <label>Asunto<input name="subject" maxlength="200"></label>
+      <label>Mensaje<textarea name="body" rows="5" required maxlength="5000">Hola, compré el pedido TV-10555 y quiero cambiarlo por otro color, ¿se puede?</textarea></label>
+      <div class="detail__actions">
+        <button class="button" value="send" type="submit">Clasificar</button>
+        <button class="button button--ghost" value="cancel" type="button" id="close-compose">Cancelar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/static/dashboard.js"></script>
+</body>
+</html>
